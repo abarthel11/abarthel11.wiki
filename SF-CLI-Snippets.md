@@ -17,7 +17,7 @@ Below are some useful snippets for Salesforce development. These commands are ta
 
 Easily create a new Scratch Org with the desired configuration.
 
-### **MacOS Example:**
+**MacOS Example:**
 
 ```
 sf org create scratch \
@@ -37,7 +37,7 @@ sf org create scratch \
 
 Generate a `package.xml` manifest file from the source directory.
 
-### **MacOS Example:**
+**MacOS Example:**
 
 ```
 sf project generate manifest \
@@ -53,7 +53,7 @@ sf project generate manifest \
 
 Validate your Salesforce project metadata against a specific org.
 
-### **MacOS Example:**
+**MacOS Example:**
 
 ```
 sf project deploy validate \
@@ -69,7 +69,7 @@ sf project deploy validate \
 
 Create an unlocked package to distribute and manage Salesforce metadata.
 
-### **MacOS Example:**
+**MacOS Example:**
 
 ```
 sf package create \
