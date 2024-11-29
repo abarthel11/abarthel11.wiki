@@ -1,6 +1,6 @@
 # Below are some useful snippets I've found for developing for Salesforce.
 ## Salesforce CLI commands
-### Generate Scratch Org
+> ### Generate Scratch Org
 **MacOS**
 ```bash
 sf org create scratch \
