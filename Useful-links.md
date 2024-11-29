@@ -24,6 +24,7 @@ A curated list of helpful resources for Salesforce development, tools, and best 
 -   [Salesforce CLI Documentation](https://developer.salesforce.com/tools/sfdxcli) - Official guide to the Salesforce CLI.
 -   [Salesforce Extensions for VS Code](https://developer.salesforce.com/tools/vscode) - Tools for developing Salesforce apps using Visual Studio Code.
 -   [Salesforce Metadata API](https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/meta_intro.htm) - Work with metadata programmatically.
+-   [Coding with the Force](https://github.com/Coding-With-The-Force) - A GitHub repository offering Salesforce development tutorials, code samples, and best practices for both beginners and experienced developers.
 
 ---
 
