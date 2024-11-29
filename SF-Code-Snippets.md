@@ -11,6 +11,7 @@ sf org create scratch \
   --duration-days __DAYS_TIL_EXPIRATION__ \
   --alias __ALIAS_OF_SCRATCH_ORG__ \
   --target-dev-hub __DEV_HUB_ALIAS__
+```
 
 **MacOS**
 ```bash
@@ -19,8 +20,9 @@ sf org create scratch \
   --duration-days 30 \
   --alias my-scratch-org \
   --target-dev-hub "Dev Org"
+```
 
-**Windows Powershell
+**Windows Powershell**
 ```bash
 sf org create scratch `
   --definition-file config/project-scratch-def.json `
@@ -29,7 +31,7 @@ sf org create scratch `
   --target-dev-hub "Dev Org"
 ```
 
-**Windows Powershell
+**Windows Powershell**
 ```bash
 sf org create scratch ^
   --definition-file config/project-scratch-def.json ^
