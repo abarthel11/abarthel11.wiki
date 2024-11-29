@@ -1,8 +1,10 @@
 # Below are some useful snippets I've found for developing for Salesforce.
 ***
+
 ## Salesforce CLI commands
 - [Generate Scratch Org](#generate-scratch-org)
 ***
+
 ### **Generate Scratch Org**
 **Example**
 ```bash
@@ -38,3 +40,27 @@ sf org create scratch ^
   --duration-days 30 ^
   --alias my-scratch-org ^
   --target-dev-hub "Dev Org"
+***
+
+### **Generate Scratch Org**
+**Example**
+```bash
+sf 
+```
+
+**MacOS**
+```bash
+sf 
+```
+
+
+**Windows Powershell**
+```bash
+sf 
+```
+
+
+**Windows Powershell**
+```bash
+sf 
+```
