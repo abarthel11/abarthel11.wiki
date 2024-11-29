@@ -3,6 +3,7 @@
 
 ## Salesforce CLI commands
 - [Generate Scratch Org](#generate-scratch-org)
+- [Query Scratch Orgs](#query-scratch-orgs)
 ***
 
 ### **Generate Scratch Org**
@@ -40,9 +41,10 @@ sf org create scratch ^
   --duration-days 30 ^
   --alias my-scratch-org ^
   --target-dev-hub "Dev Org"
+```
 ***
 
-### **Generate Scratch Org**
+### **Query Scratch Orgs**
 **Example**
 ```bash
 sf 
